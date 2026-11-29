@@ -15,7 +15,8 @@
         "/<a .*>([\\s\\S])*?<\\/a>/g",
         "/<span .*>([\\s\\S])*?<\\/span>/g",
         "/:::message[\\s\\S]*?:::/g",
-        "/:::message alert[\\s\\S]*?:::/g"
+        "/:::message alert[\\s\\S]*?:::/g",
+        "/^:::details .*$/gm"
       ]
     }
   },
